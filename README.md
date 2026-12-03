@@ -6,6 +6,18 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=1a4a6b&height=200&section=header&text=Muhammad%20Zain%20Mushtaq&fontSize=40&fontColor=ffffff&fontAlignY=35&desc=AI%20Engineer%20%7C%20ML%20Developer%20%7C%20Python%20Specialist&descSize=17&descAlignY=58&animation=fadeIn" width="100%"/>
 </p>
 
+<h1 align="center">Muhammad Zain Mushtaq</h1>
+<p align="center"><strong>Zain Mushtaq</strong> — also known as <strong>Zain</strong> — AI/ML Engineer &amp; Data Scientist, Multan, Pakistan</p>
+
+<p align="center">
+  <a href="https://zainmushtaq9.github.io/">🌐 Website</a> ·
+  <a href="https://github.com/ZainMushtaq9">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2">LinkedIn</a> ·
+  <a href="https://scholar.google.com/citations?user=PE3AYfQAAAAJ">Google Scholar</a> ·
+  <a href="https://www.kaggle.com/zainmushtaq">Kaggle</a> ·
+  <a href="mailto:zainmushtaq5439@gmail.com">Email</a>
+</p>
+
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--              TYPING ANIMATION                                  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -24,9 +36,11 @@
 
 ### 👋 About Me
 
-🎓 &nbsp;**BS Information Technology** · Bahauddin Zakariya University, Multan · **GPA 3.51 / 4.00**
+🎓 &nbsp;**BS Information Technology** · Bahauddin Zakariya University, Multan · **CGPA 3.51 / 4.00**
 🏅 &nbsp;**University Merit Award Recipient**
 📍 &nbsp;Multan, Pakistan &nbsp;|&nbsp; Open to relocation → UAE 🇦🇪 · Saudi Arabia 🇸🇦 · Oman 🇴🇲 · Qatar 🇶🇦
+
+Muhammad Zain Mushtaq (Zain Mushtaq) is an AI/ML Engineer and Data Scientist from Multan, Pakistan. He holds a BS in Information Technology from Bahauddin Zakariya University (BZU), Multan (2020–2025, CGPA 3.51/4.00, University Merit Award). His BS thesis, Aiclinix, is a multi-disease detection system for heart disease, stroke, liver disease, pneumonia and diabetes, with up to 99% accuracy, served through a Flask API for real-time diagnostics. He worked as an AI and Chatbot Developer (Internship) at ABIT Consulting (Pvt.) Ltd., Multan, from March to August 2025, and as a freelance ML Engineer from September 2023 to March 2025. His research interest is AI in healthcare and computational neuroscience — explainable AI/ML for healthcare diagnostics and neurodegenerative disease prediction, including early Alzheimer's diagnosis from multimodal neuroimaging and biomarker data.
 
 | | |
 |---|---|
@@ -43,12 +57,13 @@
 <!--              WHAT I'M UP TO                                    -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-- 🔭 **Currently building** → **AIClinix** – AI-powered multi-disease diagnostics platform (99% accuracy across 5 diseases)
-- 💼 **Status** → Freelance AI & ML Developer — open to full-time opportunities 🟢
+- 🔭 **Thesis** → **AIClinix** – AI-powered multi-disease diagnostics platform (up to 99% accuracy across 5 diseases)
+- 📓 **Notebooks** → 56 machine-learning notebooks on GitHub, each with a verified report (healthcare AI, cybersecurity, agriculture, finance, NLP)
+- 💼 **Status** → AI & ML Developer — open to full-time opportunities 🟢
 - 🌱 **Currently learning** → Agentic AI systems, scalable backend architectures, cloud deployment & LLM fine-tuning
 - 💬 **Ask me about** → AI agents, FastAPI backends, ML pipelines, web apps, scraping & automation
 - 🌍 **Open to** → Remote roles & relocation across UAE 🇦🇪 · Saudi Arabia 🇸🇦 · Oman 🇴🇲 · Qatar 🇶🇦
-- 📫 **Reach me** → [mushtaqzain180@gmail.com](mailto:mushtaqzain180@gmail.com) &nbsp;|&nbsp; [WhatsApp](https://wa.me/923069750936)
+- 📫 **Reach me** → [zainmushtaq5439@gmail.com](mailto:zainmushtaq5439@gmail.com) &nbsp;|&nbsp; [WhatsApp](https://wa.me/923069750936)
 
 ---
 
@@ -110,13 +125,13 @@
     <td width="50%" valign="top">
       <h3>🏥 AIClinix</h3>
       <p><strong>AI-Powered Multi-Disease Diagnostics</strong></p>
-      <p>Detects 5 diseases (Heart, Stroke, Liver, Pneumonia, Diabetes) with <strong>99% accuracy</strong>. Built with TensorFlow, Flask REST API, and a responsive web dashboard for clinical use.</p>
+      <p>Detects 5 diseases (Heart, Stroke, Liver, Pneumonia, Diabetes) with <strong>up to 99% accuracy</strong>. Built with TensorFlow, Flask REST API, and a responsive web dashboard for clinical use.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-1a1a2e?style=flat-square&logo=python&logoColor=B8860B"/>
         <img src="https://img.shields.io/badge/TensorFlow-1a1a2e?style=flat-square&logo=tensorflow&logoColor=B8860B"/>
         <img src="https://img.shields.io/badge/Flask-1a1a2e?style=flat-square&logo=flask&logoColor=B8860B"/>
       </p>
-      <p>⭐ <strong>Final Year Project · Merit Award · GPA 4.00/A</strong></p>
+      <p>⭐ <strong>Final Year Project · Merit Award</strong></p>
     </td>
     <td width="50%" valign="top">
       <h3>📊 Hisab Rakho</h3>
@@ -196,13 +211,17 @@
 
 ### 💼 Experience
 
-**💻 Freelance AI & ML Developer** &nbsp;`Sep 2023 – Present`
+**💻 Freelance AI & ML Developer** &nbsp;`Sep 2023 – Mar 2025`
 
-- 🧠 Built **99%-accurate** diagnostic ML models for 5 healthcare conditions (Heart, Stroke, Liver, Pneumonia, Diabetes)
+- 🧠 Built **up to 99%-accurate** diagnostic ML models for 5 healthcare conditions (Heart, Stroke, Liver, Pneumonia, Diabetes)
 - 🔒 Developed DDoS & SQL injection detection systems for cybersecurity clients
 - 🤖 Integrated **Claude API & Gemini API** for LLM-powered automation and intelligent document processing
 - 🛠️ Delivered **10+ client projects** — dashboards, e-commerce platforms, scrapers & production REST APIs
 - ⚙️ Automated ERP/MRP business workflows with multi-key failover logic, improving operational efficiency by **20%**
+
+**💻 AI and Chatbot Developer (Internship)** &nbsp;`Mar 2025 – Aug 2025`
+
+- ABIT Consulting (Pvt.) Ltd., Multan — education/retail/civic chatbots (SQL Query Agent, University Helpdesk Bot), ERP/MRP automation
 
 ---
 
@@ -213,15 +232,23 @@
 ### 🌐 Connect with Me
 
 <p align="center">
+  <a href="https://zainmushtaq9.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Website-zainmushtaq9.github.io-1a4a6b?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website"/>
+  </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://scholar.google.com/citations?user=PE3AYfQAAAAJ" target="_blank">
+    <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/>
   </a>
   &nbsp;
   <a href="https://www.kaggle.com/zainmushtaq" target="_blank">
     <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
   </a>
   &nbsp;
-  <a href="mailto:mushtaqzain180@gmail.com">
+  <a href="mailto:zainmushtaq5439@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
   &nbsp;
