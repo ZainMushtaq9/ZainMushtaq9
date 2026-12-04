@@ -36,11 +36,11 @@
 
 ### 👋 About Me
 
-🎓 &nbsp;**BS Information Technology** · Bahauddin Zakariya University, Multan · **CGPA 3.51 / 4.00**
+🎓 &nbsp;**BS Information Technology** · Bahauddin Zakariya University, Multan
 🏅 &nbsp;**University Merit Award Recipient**
 📍 &nbsp;Multan, Pakistan &nbsp;|&nbsp; Open to relocation → UAE 🇦🇪 · Saudi Arabia 🇸🇦 · Oman 🇴🇲 · Qatar 🇶🇦
 
-Muhammad Zain Mushtaq (Zain Mushtaq) is an AI/ML Engineer and Data Scientist from Multan, Pakistan. He holds a BS in Information Technology from Bahauddin Zakariya University (BZU), Multan (2020–2025, CGPA 3.51/4.00, University Merit Award). His BS thesis, Aiclinix, is a multi-disease detection system for heart disease, stroke, liver disease, pneumonia and diabetes, with up to 99% accuracy, served through a Flask API for real-time diagnostics. He worked as an AI and Chatbot Developer (Internship) at ABIT Consulting (Pvt.) Ltd., Multan, from March to August 2025, and as a freelance ML Engineer from September 2023 to March 2025. His research interest is AI in healthcare and computational neuroscience — explainable AI/ML for healthcare diagnostics and neurodegenerative disease prediction, including early Alzheimer's diagnosis from multimodal neuroimaging and biomarker data.
+Muhammad Zain Mushtaq (Zain Mushtaq) is an AI/ML Engineer and Data Scientist from Multan, Pakistan. He holds a BS in Information Technology from Bahauddin Zakariya University (BZU), Multan (2020–2025, University Merit Award). His BS thesis, Aiclinix, is a multi-disease detection system for heart disease, stroke, liver disease, pneumonia and diabetes, with up to 99% accuracy, served through a Flask API for real-time diagnostics. He worked as an AI and Chatbot Developer (Internship) at ABIT Consulting (Pvt.) Ltd., Multan, from March to August 2025, and as a freelance ML Engineer from September 2023 to March 2025. His research interest is AI in healthcare and computational neuroscience — explainable AI/ML for healthcare diagnostics and neurodegenerative disease prediction, including early Alzheimer's diagnosis from multimodal neuroimaging and biomarker data.
 
 | | |
 |---|---|
