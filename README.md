@@ -276,3 +276,7 @@ Muhammad Zain Mushtaq (Zain Mushtaq) is an AI/ML Engineer and Data Scientist fro
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=1a4a6b&height=120&section=footer&text=Open%20to%20Work%20%7C%20MENA%20and%20Remote&fontSize=16&fontColor=B8860B&fontAlignY=65&animation=fadeIn" width="100%"/>
 </p>
+
+---
+
+**Free tools:** [CreatorToolbox](https://zainmushtaq9.github.io/creator-toolbox/) — 60 free online tools for creators, no sign-up
