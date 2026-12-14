@@ -3,14 +3,14 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1a4a6b&height=200&section=header&text=Muhammad%20Zain%20Mushtaq&fontSize=40&fontColor=ffffff&fontAlignY=35&desc=AI%20Engineer%20%7C%20ML%20Developer%20%7C%20Python%20Specialist&descSize=17&descAlignY=58&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=1a4a6b&height=200&section=header&text=Muhammad%20Zain%20Mushtaq&fontSize=40&fontColor=ffffff&fontAlignY=35&desc=Data%20Scientist%20and%20Machine%20Learning%20Engineer&descSize=17&descAlignY=58&animation=fadeIn" width="100%"/>
 </p>
 
 <h1 align="center">Muhammad Zain Mushtaq</h1>
-<p align="center"><strong>Zain Mushtaq</strong> — also known as <strong>Zain</strong> — AI/ML Engineer &amp; Data Scientist, Multan, Pakistan</p>
+<p align="center"><strong>Zain Mushtaq</strong> — also known as <strong>Zain</strong> — Data Scientist and Machine Learning Engineer, Multan, Pakistan</p>
 
 <p align="center">
-  <a href="https://zainmushtaq9.github.io/">🌐 Website</a> ·
+  <a href="https://zainmushtaq9.github.io/">🌐 Website</a> ·  <a href="https://zainmushtaq9.github.io/about/">About</a> ·
   <a href="https://github.com/ZainMushtaq9">GitHub</a> ·
   <a href="https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2">LinkedIn</a> ·
   <a href="https://scholar.google.com/citations?user=PE3AYfQAAAAJ">Google Scholar</a> ·
@@ -23,7 +23,7 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B8860B&center=true&vCenter=true&width=600&lines=Freelance+AI+%26+ML+Developer;Machine+Learning+Engineer;Full-Stack+Web+Developer;Python+%7C+FastAPI+%7C+TensorFlow+Expert;Open+to+Work+%F0%9F%9F%A2+%7C+MENA+%26+Remote+%F0%9F%8C%8D" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B8860B&center=true&vCenter=true&width=600&lines=Data+Scientist+and+Machine+Learning+Engineer;Artificial+Intelligence;Machine+Learning;Deep+Learning;Medical+AI" alt="Typing SVG" />
 </p>
 
 ---
@@ -38,15 +38,15 @@
 
 🎓 &nbsp;**BS Information Technology** · Bahauddin Zakariya University, Multan
 🏅 &nbsp;**University Merit Award Recipient**
-📍 &nbsp;Multan, Pakistan &nbsp;|&nbsp; Open to relocation → UAE 🇦🇪 · Saudi Arabia 🇸🇦 · Oman 🇴🇲 · Qatar 🇶🇦
+📍 &nbsp;Multan, Pakistan
 
-Muhammad Zain Mushtaq (Zain Mushtaq) is an AI/ML Engineer and Data Scientist from Multan, Pakistan. He holds a BS in Information Technology from Bahauddin Zakariya University (BZU), Multan (2020–2024, University Merit Award). His BS thesis, Aiclinix, is a multi-disease detection system for heart disease, stroke, liver disease, pneumonia and diabetes, with up to 99% accuracy, served through a Flask API for real-time diagnostics. He worked as an AI and Chatbot Developer (Internship) at ABIT Consulting (Pvt.) Ltd., Multan, from March to August 2025, and as a freelance ML Engineer from September 2023 to March 2025. His research interest is AI in healthcare and computational neuroscience — explainable AI/ML for healthcare diagnostics and neurodegenerative disease prediction, including early Alzheimer's diagnosis from multimodal neuroimaging and biomarker data.
+Muhammad Zain Mushtaq (Zain Mushtaq) is a Data Scientist and Machine Learning Engineer from Multan, Pakistan. He holds a BS in Information Technology from Bahauddin Zakariya University (BZU), Multan (2020–2024, University Merit Award). His BS thesis, Aiclinix, is a multi-disease detection system for heart disease, stroke, liver disease, pneumonia and diabetes (documented results include pneumonia 92% and stroke 88%; a research/thesis project, not a clinically validated diagnostic tool), served through a Flask API. He worked as an AI and Chatbot Developer (Internship) at ABIT Consulting (Pvt.) Ltd., Multan, from March to August 2025, and as a freelance ML Engineer from September 2023 to March 2025. His research interest is AI in healthcare and computational neuroscience — explainable AI/ML for healthcare diagnostics and neurodegenerative disease prediction, including early Alzheimer's diagnosis from multimodal neuroimaging and biomarker data.
 
 | | |
 |---|---|
 | 💻 **Languages** | Python · JavaScript · Java · SQL |
 | 🤖 **AI / ML Stack** | TensorFlow · Scikit-learn · LangChain · Claude API · Gemini API |
-| 🌐 **Web Stack** | FastAPI · Flask · Firebase · HTML / CSS / JS |
+| 🌐 **Web Stack** | Flask · Firebase · HTML / CSS / JS |
 | ❤️ **Interests** | Agentic AI · LLMs · Healthcare Tech · Automation · Open-Source |
 
 <br clear="right"/>
@@ -57,12 +57,12 @@ Muhammad Zain Mushtaq (Zain Mushtaq) is an AI/ML Engineer and Data Scientist fro
 <!--              WHAT I'M UP TO                                    -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-- 🔭 **Thesis** → **AIClinix** – AI-powered multi-disease diagnostics platform (up to 99% accuracy across 5 diseases)
+- 🔭 **Thesis** → **AIClinix** – AI-powered multi-disease diagnostics platform (documented results: pneumonia 92%, stroke 88%; research/thesis project, not clinically validated)
 - 📓 **Notebooks** → 56 machine-learning notebooks on GitHub, each with a verified report (healthcare AI, cybersecurity, agriculture, finance, NLP)
-- 💼 **Status** → AI & ML Developer — open to full-time opportunities 🟢
+- 💼 **Status** → Data Scientist and Machine Learning Engineer — open to full-time opportunities 🟢
 - 🌱 **Currently learning** → Agentic AI systems, scalable backend architectures, cloud deployment & LLM fine-tuning
-- 💬 **Ask me about** → AI agents, FastAPI backends, ML pipelines, web apps, scraping & automation
-- 🌍 **Open to** → Remote roles & relocation across UAE 🇦🇪 · Saudi Arabia 🇸🇦 · Oman 🇴🇲 · Qatar 🇶🇦
+- 💬 **Ask me about** → AI agents, ML pipelines, Medical AI, scraping & automation
+- 🌍 **Open to** → Remote roles
 - 📫 **Reach me** → [zainmushtaq5439@gmail.com](mailto:zainmushtaq5439@gmail.com) &nbsp;|&nbsp; [WhatsApp](https://wa.me/923069750936)
 
 ---
@@ -85,11 +85,11 @@ Muhammad Zain Mushtaq (Zain Mushtaq) is an AI/ML Engineer and Data Scientist fro
 
 **Backend & APIs**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-1a4a6b?style=for-the-badge&logo=fastapi&logoColor=white)
+
 ![Flask](https://img.shields.io/badge/Flask-1a4a6b?style=for-the-badge&logo=flask&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-1a4a6b?style=for-the-badge&logo=postman&logoColor=white)
 
-**Frontend & Full-Stack**
+**Frontend**
 
 ![HTML5](https://img.shields.io/badge/HTML5-2a3f55?style=for-the-badge&logo=html5&logoColor=B8860B)
 ![CSS3](https://img.shields.io/badge/CSS3-2a3f55?style=for-the-badge&logo=css3&logoColor=B8860B)
@@ -125,7 +125,7 @@ Muhammad Zain Mushtaq (Zain Mushtaq) is an AI/ML Engineer and Data Scientist fro
     <td width="50%" valign="top">
       <h3>🏥 AIClinix</h3>
       <p><strong>AI-Powered Multi-Disease Diagnostics</strong></p>
-      <p>Detects 5 diseases (Heart, Stroke, Liver, Pneumonia, Diabetes) with <strong>up to 99% accuracy</strong>. Built with TensorFlow, Flask REST API, and a responsive web dashboard for clinical use.</p>
+      <p>Screens for 5 diseases (Heart, Stroke, Liver, Pneumonia, Diabetes). Documented results include <strong>pneumonia 92%</strong> and <strong>stroke 88%</strong>. Built with TensorFlow, Flask REST API, and a responsive web dashboard. Research/thesis project — not clinically validated.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-1a1a2e?style=flat-square&logo=python&logoColor=B8860B"/>
         <img src="https://img.shields.io/badge/TensorFlow-1a1a2e?style=flat-square&logo=tensorflow&logoColor=B8860B"/>
@@ -135,7 +135,7 @@ Muhammad Zain Mushtaq (Zain Mushtaq) is an AI/ML Engineer and Data Scientist fro
     </td>
     <td width="50%" valign="top">
       <h3>📊 Hisab Rakho</h3>
-      <p><strong>Full-Stack Accounting & Ledger PWA</strong></p>
+      <p><strong>Accounting & Ledger PWA</strong></p>
       <p>A complete shop management app with offline-first PWA architecture, Firebase backend, real-time sync, POS, inventory, and financial reporting modules.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-1a4a6b?style=flat-square&logo=javascript&logoColor=white"/>
@@ -213,7 +213,7 @@ Muhammad Zain Mushtaq (Zain Mushtaq) is an AI/ML Engineer and Data Scientist fro
 
 **💻 Freelance AI & ML Developer** &nbsp;`Sep 2023 – Mar 2025`
 
-- 🧠 Built **up to 99%-accurate** diagnostic ML models for 5 healthcare conditions (Heart, Stroke, Liver, Pneumonia, Diabetes)
+- 🧠 Built diagnostic ML models for 5 healthcare conditions (Heart, Stroke, Liver, Pneumonia, Diabetes), with documented pneumonia 92% and stroke 88% results (research prototypes, not clinically validated)
 - 🔒 Developed DDoS & SQL injection detection systems for cybersecurity clients
 - 🤖 Integrated **Claude API & Gemini API** for LLM-powered automation and intelligent document processing
 - 🛠️ Delivered **10+ client projects** — dashboards, e-commerce platforms, scrapers & production REST APIs
@@ -274,7 +274,7 @@ Muhammad Zain Mushtaq (Zain Mushtaq) is an AI/ML Engineer and Data Scientist fro
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1a4a6b&height=120&section=footer&text=Open%20to%20Work%20%7C%20MENA%20and%20Remote&fontSize=16&fontColor=B8860B&fontAlignY=65&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=1a4a6b&height=120&section=footer&text=Data%20Scientist%20and%20Machine%20Learning%20Engineer&fontSize=16&fontColor=B8860B&fontAlignY=65&animation=fadeIn" width="100%"/>
 </p>
 
 ---
