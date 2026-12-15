@@ -7,7 +7,7 @@
 </p>
 
 <h1 align="center">Muhammad Zain Mushtaq</h1>
-<p align="center"><strong>Zain Mushtaq</strong> — also known as <strong>Zain</strong> — Data Scientist and Machine Learning Engineer, Multan, Pakistan</p>
+<p align="center">Zain Mushtaq — also known as Zain Malik and Malik Zain — Data Scientist and Machine Learning Engineer, Multan, Pakistan.</p>
 
 <p align="center">
   <a href="https://zainmushtaq9.github.io/">🌐 Website</a> ·  <a href="https://zainmushtaq9.github.io/about/">About</a> ·
