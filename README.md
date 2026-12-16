@@ -291,4 +291,4 @@ Muhammad Zain Mushtaq (Zain Mushtaq) is a Data Scientist and Machine Learning En
 </p>
 
 <p align="center"><em>Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer, Multan, Pakistan. Official biography: <a href="https://zainmushtaq9.github.io/about/">zainmushtaq9.github.io/about</a></em></p>
-
+<p align="center"><a href="docs/muhammad-zain-mushtaq-official-portrait.md">Official professional portrait</a> · <a href="docs/muhammad-zain-mushtaq-working-on-ai.md">Working on AI and software development</a></p>
