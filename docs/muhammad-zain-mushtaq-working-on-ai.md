@@ -1,6 +1,6 @@
 # Muhammad Zain Mushtaq Working on Artificial Intelligence and Software Development
 
-<img src="../assets/zain-mushtaq-coding-profile.webp" width="480" alt="Zain Mushtaq coding on a laptop — Muhammad Zain Mushtaq, AI and Machine Learning Engineer, Multan, Pakistan" />
+<img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp" width="480" alt="Zain Mushtaq coding on a laptop — Muhammad Zain Mushtaq, AI and Machine Learning Engineer, Multan, Pakistan" />
 
 *Muhammad Zain Mushtaq (Zain Mushtaq) coding on a laptop — professional activity photograph of the AI and Machine Learning Engineer from Multan, Pakistan.*
 
