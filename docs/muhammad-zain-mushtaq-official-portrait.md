@@ -1,6 +1,6 @@
 # Muhammad Zain Mushtaq — Official Professional Portrait
 
-<img src="../assets/muhammad-zain-mushtaq-working.webp" width="480" alt="Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, Pakistan, working on a laptop" />
+<img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp" width="480" alt="Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, Pakistan, working on a laptop" />
 
 *Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan, working on artificial intelligence projects.*
 
