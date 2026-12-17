@@ -31,7 +31,7 @@ He holds a BS in Information Technology from Bahauddin Zakariya University (BZU)
 - Kaggle: [kaggle.com/zainmushtaq](https://www.kaggle.com/zainmushtaq)
 - LinkedIn: [linkedin.com/in/muhammad-zain-mushtaq-ab54871b2](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
 - ORCID: [orcid.org/0009-0001-1725-5881](https://orcid.org/0009-0001-1725-5881)
-- ORCID: [orcid.org/0009-0001-1725-5881](https://orcid.org/0009-0001-1725-5881)
+- Google Scholar: [scholar.google.com](https://scholar.google.com/citations?user=PE3AYfQAAAAJ)
 
 ## Official photographs
 
