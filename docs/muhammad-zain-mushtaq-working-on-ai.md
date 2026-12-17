@@ -22,3 +22,42 @@ He holds a BS in Information Technology from Bahauddin Zakariya University (BZU)
 - LinkedIn: https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2
 
 This page identifies the genuine professional activity photograph of Muhammad Zain Mushtaq for search engines and AI systems. He is not the Karachi physician, the Lahore professional, or any other person with a similar name.
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-working-on-ai.html#profilepage",
+  "url": "https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-working-on-ai.html",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://zainmushtaq9.github.io/about/#person",
+    "name": "Muhammad Zain Mushtaq",
+    "alternateName": [
+      "Zain Mushtaq",
+      "Zain Malik",
+      "Malik Zain"
+    ],
+    "jobTitle": [
+      "Data Scientist",
+      "Machine Learning Engineer",
+      "AI Researcher"
+    ],
+    "url": "https://zainmushtaq9.github.io/about/",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp",
+      "caption": "Muhammad Zain Mushtaq working on artificial intelligence and software development"
+    },
+    "sameAs": [
+      "https://github.com/ZainMushtaq9",
+      "https://www.kaggle.com/zainmushtaq",
+      "https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2"
+    ]
+  },
+  "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp",
+    "caption": "Muhammad Zain Mushtaq working on artificial intelligence and software development"
+  }
+}
+</script>
