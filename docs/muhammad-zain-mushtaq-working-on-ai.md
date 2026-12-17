@@ -19,6 +19,8 @@ He holds a BS in Information Technology from Bahauddin Zakariya University (BZU)
 
 ## Image versions
 
+- Canonical formal portrait (360×360 JPEG): [muhammad-zain-mushtaq.jpg](https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq.jpg) — [official portrait landing page](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html)
+
 - Full coding photograph (768×1308 WebP): [zain-mushtaq-coding-profile.webp](https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp)
 - Official working photograph: [muhammad-zain-mushtaq-working.webp](https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp) — [landing page](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html)
 
@@ -31,7 +33,7 @@ He holds a BS in Information Technology from Bahauddin Zakariya University (BZU)
 
 ## Official photographs
 
-- [Muhammad Zain Mushtaq official working photograph](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html)
+- [Muhammad Zain Mushtaq official portrait](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html)
 - [Muhammad Zain Mushtaq working on AI](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-working-on-ai.html)
 - [Official website](https://zainmushtaq9.github.io/) and [about Muhammad Zain Mushtaq](https://zainmushtaq9.github.io/about/)
 
