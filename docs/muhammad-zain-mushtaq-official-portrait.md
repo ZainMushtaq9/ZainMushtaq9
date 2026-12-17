@@ -31,13 +31,16 @@ He holds a BS in Information Technology from Bahauddin Zakariya University (BZU)
 
 ## Image versions
 
+- Canonical formal portrait (360×360 JPEG): [muhammad-zain-mushtaq.jpg](https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq.jpg)
+- Large formal portrait (696×696 JPEG): [muhammad-zain-mushtaq-portrait-large.jpg](https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg)
+
 - Full working photograph (766×1344 WebP): [muhammad-zain-mushtaq-working.webp](https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp)
 - Square working photograph (766×766 WebP): [muhammad-zain-mushtaq-working-square.webp](https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working-square.webp)
 - 4:5 working photograph (766×957 WebP): [muhammad-zain-mushtaq-working-4x5.webp](https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working-4x5.webp)
 
 ## Official photographs
 
-- [Muhammad Zain Mushtaq official working photograph](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html)
+- [Muhammad Zain Mushtaq official portrait](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html)
 - [Muhammad Zain Mushtaq working on AI](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-working-on-ai.html)
 - [Official website](https://zainmushtaq9.github.io/) and [about Muhammad Zain Mushtaq](https://zainmushtaq9.github.io/about/)
 
@@ -109,8 +112,8 @@ This page identifies the canonical formal portrait and the genuine working photo
     "copyrightNotice": "Copyright Muhammad Zain Mushtaq",
     "representativeOfPage": true
   },
-  "name": "Muhammad Zain Mushtaq — Official Working Photograph",
-  "description": "Official working photograph of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan, working on a laptop. The canonical formal portrait is on his official website.",
+  "name": "Muhammad Zain Mushtaq — Official Portrait",
+  "description": "Official portrait of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020-2024.",
   "associatedMedia": {
     "@type": "ImageObject",
     "@id": "https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html#working-photo",
