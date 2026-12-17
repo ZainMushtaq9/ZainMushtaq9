@@ -16,6 +16,7 @@
   <a href="https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2">LinkedIn</a> ·
   <a href="https://scholar.google.com/citations?user=PE3AYfQAAAAJ">Google Scholar</a> ·
   <a href="https://www.kaggle.com/zainmushtaq">Kaggle</a> · <a href="https://orcid.org/0009-0001-1725-5881">ORCID</a> ·
+  <a href="https://www.facebook.com/zainmushtaq5439">Facebook</a> ·
   <a href="mailto:zainmushtaq5439@gmail.com">Email</a>
 </p>
 
@@ -246,6 +247,14 @@ Muhammad Zain Mushtaq (Zain Mushtaq, also known as Zain Malik and Malik Zain) is
   &nbsp;
   <a href="https://www.kaggle.com/zainmushtaq" target="_blank">
     <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
+  </a>
+  &nbsp;
+  <a href="https://orcid.org/0009-0001-1725-5881" target="_blank">
+    <img src="https://img.shields.io/badge/ORCID-0009--0001--1725--5881-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/>
+  </a>
+  &nbsp;
+  <a href="https://www.facebook.com/zainmushtaq5439" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
   </a>
   &nbsp;
   <a href="mailto:zainmushtaq5439@gmail.com">
