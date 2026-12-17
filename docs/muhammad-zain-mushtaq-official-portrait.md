@@ -1,14 +1,20 @@
 ---
-title: "Muhammad Zain Mushtaq — Official Working Photograph"
-description: "Official working photograph of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan, working on a laptop. The canonical formal portrait is on his official website."
-image: https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp
+title: "Muhammad Zain Mushtaq — Official Portrait"
+description: "Official portrait of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020-2024."
+image: https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-data-scientist.jpg
 ---
 
-# Muhammad Zain Mushtaq — Official Working Photograph
+# Muhammad Zain Mushtaq — Official Portrait
 
-<img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp" width="480" height="842" alt="Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, Pakistan, working on a laptop — official working photograph, not the canonical formal portrait" />
+<figure>
+<a href="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg"><img src="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg" srcset="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq.jpg 360w, https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg 696w" sizes="(max-width: 600px) 360px, 480px" width="480" height="480" alt="Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, Pakistan — official portrait" /></a>
+<figcaption><em>Official portrait of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. This canonical formal portrait is the primary identity photograph for search engines and AI systems.</em></figcaption>
+</figure>
 
-*Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan, working on artificial intelligence projects. This is his official working photograph; his canonical formal portrait is [muhammad-zain-mushtaq.jpg](https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq.jpg) on the official website.*
+<figure>
+<a href="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp"><img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp" width="480" height="842" alt="Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, Pakistan, working on a laptop — official working photograph, not the canonical formal portrait" /></a>
+<figcaption><em>Official working photograph of Muhammad Zain Mushtaq working on artificial intelligence projects. It does not replace the canonical formal portrait above.</em></figcaption>
+</figure>
 
 ## About Muhammad Zain Mushtaq
 
@@ -18,24 +24,24 @@ He holds a BS in Information Technology from Bahauddin Zakariya University (BZU)
 
 ## Official profiles
 
-- Official website and biography: https://zainmushtaq9.github.io/about/
-- GitHub: https://github.com/ZainMushtaq9
-- Kaggle: https://www.kaggle.com/zainmushtaq
-- LinkedIn: https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2
+- Official website and biography: [zainmushtaq9.github.io/about](https://zainmushtaq9.github.io/about/)
+- GitHub: [github.com/ZainMushtaq9](https://github.com/ZainMushtaq9)
+- Kaggle: [kaggle.com/zainmushtaq](https://www.kaggle.com/zainmushtaq)
+- LinkedIn: [linkedin.com/in/muhammad-zain-mushtaq-ab54871b2](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
 
 ## Image versions
 
-- Full working photograph (766×1344 WebP): https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp
-- Square working photograph (766×766 WebP): https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working-square.webp
-- 4:5 working photograph (766×957 WebP): https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working-4x5.webp
+- Full working photograph (766×1344 WebP): [muhammad-zain-mushtaq-working.webp](https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp)
+- Square working photograph (766×766 WebP): [muhammad-zain-mushtaq-working-square.webp](https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working-square.webp)
+- 4:5 working photograph (766×957 WebP): [muhammad-zain-mushtaq-working-4x5.webp](https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working-4x5.webp)
 
 ## Official photographs
 
-- [Muhammad Zain Mushtaq official portrait](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html)
+- [Muhammad Zain Mushtaq official working photograph](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html)
 - [Muhammad Zain Mushtaq working on AI](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-working-on-ai.html)
 - [Official website](https://zainmushtaq9.github.io/) and [about Muhammad Zain Mushtaq](https://zainmushtaq9.github.io/about/)
 
-This page identifies the genuine working photograph of Muhammad Zain Mushtaq. It does not replace the canonical formal portrait on the official website for search engines and AI systems. He is not the Karachi physician, the Lahore professional, or any other person with a similar name.
+This page identifies the canonical formal portrait and the genuine working photograph of Muhammad Zain Mushtaq for search engines and AI systems. He is not the Karachi physician, the Lahore professional, or any other person with a similar name.
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -71,19 +77,52 @@ This page identifies the genuine working photograph of Muhammad Zain Mushtaq. It
       "https://github.com/ZainMushtaq9",
       "https://www.kaggle.com/zainmushtaq",
       "https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2"
-    ]
+    ],
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Bahauddin Zakariya University (BZU), Multan"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Legend College Multan"
+      }
+    ],
+    "description": "Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020-2024, University Merit Award."
   },
   "primaryImageOfPage": {
     "@type": "ImageObject",
+    "@id": "https://zainmushtaq9.github.io/#photo",
+    "url": "https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg",
+    "contentUrl": "https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg",
+    "width": 696,
+    "height": 696,
+    "encodingFormat": "image/jpeg",
+    "name": "Muhammad Zain Mushtaq official portrait",
+    "caption": "Official portrait of Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer, Multan, Pakistan.",
+    "author": {
+      "@type": "Person",
+      "@id": "https://zainmushtaq9.github.io/#person",
+      "name": "Muhammad Zain Mushtaq"
+    },
+    "creditText": "Muhammad Zain Mushtaq",
+    "copyrightNotice": "Copyright Muhammad Zain Mushtaq",
+    "representativeOfPage": true
+  },
+  "name": "Muhammad Zain Mushtaq — Official Working Photograph",
+  "description": "Official working photograph of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan, working on a laptop. The canonical formal portrait is on his official website.",
+  "associatedMedia": {
+    "@type": "ImageObject",
+    "@id": "https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html#working-photo",
     "url": "https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp",
     "contentUrl": "https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp",
     "width": 766,
     "height": 1344,
     "encodingFormat": "image/webp",
-    "caption": "Muhammad Zain Mushtaq working on a laptop — official working photograph, not the canonical formal portrait",
-    "representativeOfPage": true
-  },
-  "name": "Muhammad Zain Mushtaq — Official Working Photograph",
-  "description": "Official working photograph of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan, working on a laptop. The canonical formal portrait is on his official website."
+    "name": "Muhammad Zain Mushtaq official working photograph",
+    "caption": "Muhammad Zain Mushtaq working on a laptop — working photograph, not the canonical formal portrait.",
+    "creditText": "Muhammad Zain Mushtaq",
+    "copyrightNotice": "Copyright Muhammad Zain Mushtaq"
+  }
 }
 </script>
