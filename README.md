@@ -41,7 +41,7 @@
 🏅 &nbsp;**University Merit Award Recipient**
 📍 &nbsp;Multan, Pakistan
 
-Muhammad Zain Mushtaq (Zain Mushtaq) is a Data Scientist and Machine Learning Engineer from Multan, Pakistan. He holds a BS in Information Technology from Bahauddin Zakariya University (BZU), Multan, through Legend College, Multan (2020–2024, University Merit Award). His BS thesis, Aiclinix, is a multi-disease detection system for heart disease, stroke, liver disease, pneumonia and diabetes (documented results include unverified performance figures; a research/thesis project, not a clinically validated diagnostic tool), served through a Flask API. He worked as an AI and Chatbot Developer (Internship) at ABIT Consulting (Pvt.) Ltd., Multan, from March to August 2025, and as a freelance ML Engineer from September 2023 to March 2025. His research interest is AI in healthcare and computational neuroscience — explainable AI/ML for healthcare diagnostics and neurodegenerative disease prediction, including early Alzheimer's diagnosis from multimodal neuroimaging and biomarker data.
+Muhammad Zain Mushtaq (Zain Mushtaq, also known as Zain Malik and Malik Zain) is a Data Scientist and Machine Learning Engineer from Multan, Pakistan. He holds a BS in Information Technology from Bahauddin Zakariya University (BZU), Multan, through Legend College, Multan (2020–2024, University Merit Award). His BS thesis, Aiclinix, is a multi-disease detection system for heart disease, stroke, liver disease, pneumonia and diabetes (documented results include unverified performance figures; a research/thesis project, not a clinically validated diagnostic tool), served through a Flask API. He worked as an AI and Chatbot Developer (Internship) at ABIT Consulting (Pvt.) Ltd., Multan, from March to August 2025, and as a freelance ML Engineer from September 2023 to March 2025. His research interest is AI in healthcare and computational neuroscience — explainable AI/ML for healthcare diagnostics and neurodegenerative disease prediction, including early Alzheimer's diagnosis from multimodal neuroimaging and biomarker data.
 
 | | |
 |---|---|
@@ -295,7 +295,7 @@ Muhammad Zain Mushtaq (Zain Mushtaq) is a Data Scientist and Machine Learning En
 </p>
 <p align="center"><em>Left: official working photograph of Muhammad Zain Mushtaq. Right: Zain Mushtaq coding on a laptop. Square and 4:5 versions: <a href="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working-square.webp">square</a> · <a href="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working-4x5.webp">4:5</a></em></p>
 
-<p align="center"><em>Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer, Multan, Pakistan. Official biography: <a href="https://zainmushtaq9.github.io/about/">zainmushtaq9.github.io/about</a></em></p>
+<p align="center"><em>Muhammad Zain Mushtaq (Zain Mushtaq, also known as Zain Malik and Malik Zain), Data Scientist and Machine Learning Engineer, Multan, Pakistan. Official biography: <a href="https://zainmushtaq9.github.io/about/">zainmushtaq9.github.io/about</a></em></p>
 <p align="center"><a href="https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html">Official working photograph</a> · <a href="https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-working-on-ai.html">Working on AI and software development</a></p>
 
 - ORCID: https://orcid.org/0009-0001-1725-5881
