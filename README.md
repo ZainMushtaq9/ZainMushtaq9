@@ -286,9 +286,9 @@ Muhammad Zain Mushtaq (Zain Mushtaq) is a Data Scientist and Machine Learning En
 ### 📷 Muhammad Zain Mushtaq — Photos
 
 <p align="center">
-  <img src="assets/muhammad-zain-mushtaq-working.webp" width="320" alt="Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, working on a laptop" />
-  <img src="assets/zain-mushtaq-coding-profile.webp" width="320" alt="Zain Mushtaq coding on a laptop — Muhammad Zain Mushtaq, AI and Machine Learning Engineer, Multan, Pakistan" />
+  <a href="https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html"><img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp" width="320" alt="Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, working on a laptop" /></a>
+  <a href="https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-working-on-ai.html"><img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp" width="320" alt="Zain Mushtaq coding on a laptop — Muhammad Zain Mushtaq, AI and Machine Learning Engineer, Multan, Pakistan" /></a>
 </p>
 
 <p align="center"><em>Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer, Multan, Pakistan. Official biography: <a href="https://zainmushtaq9.github.io/about/">zainmushtaq9.github.io/about</a></em></p>
-<p align="center"><a href="docs/muhammad-zain-mushtaq-official-portrait.md">Official professional portrait</a> · <a href="docs/muhammad-zain-mushtaq-working-on-ai.md">Working on AI and software development</a></p>
+<p align="center"><a href="https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html">Official professional portrait</a> · <a href="https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-working-on-ai.html">Working on AI and software development</a></p>
