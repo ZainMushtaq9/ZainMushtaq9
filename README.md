@@ -37,7 +37,7 @@
 
 ### 👋 About Me
 
-🎓 &nbsp;**BS Information Technology** · Bahauddin Zakariya University, Multan
+🎓 &nbsp;**BS Information Technology** · Bahauddin Zakariya University (BZU), Multan, through Legend College, Multan (2020–2024)
 🏅 &nbsp;**University Merit Award Recipient**
 📍 &nbsp;Multan, Pakistan
 
@@ -59,7 +59,7 @@ Muhammad Zain Mushtaq (Zain Mushtaq) is a Data Scientist and Machine Learning En
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 - 🔭 **Thesis** → **AIClinix** – AI-powered multi-disease diagnostics platform (documented results: pneumonia 92%, stroke 88%; research/thesis project, not clinically validated)
-- 📓 **Notebooks** → 56 machine-learning notebooks on GitHub, each with a verified report (healthcare AI, cybersecurity, agriculture, finance, NLP)
+- 📓 **Projects** → 25 machine-learning projects and 20 journal reports, with 42 public GitHub repositories (healthcare AI, cybersecurity, agriculture, finance, NLP) — [zainmushtaq9.github.io](https://zainmushtaq9.github.io/)
 - 💼 **Status** → Data Scientist and Machine Learning Engineer — open to full-time opportunities 🟢
 - 🌱 **Currently learning** → Agentic AI systems, scalable backend architectures, cloud deployment & LLM fine-tuning
 - 💬 **Ask me about** → AI agents, ML pipelines, Medical AI, scraping & automation
@@ -218,7 +218,6 @@ Muhammad Zain Mushtaq (Zain Mushtaq) is a Data Scientist and Machine Learning En
 - 🔒 Developed DDoS & SQL injection detection systems for cybersecurity clients
 - 🤖 Integrated **Claude API & Gemini API** for LLM-powered automation and intelligent document processing
 - 🛠️ Delivered **10+ client projects** — dashboards, e-commerce platforms, scrapers & production REST APIs
-- ⚙️ Automated ERP/MRP business workflows with multi-key failover logic, improving operational efficiency by **20%**
 
 **💻 AI and Chatbot Developer (Internship)** &nbsp;`Mar 2025 – Aug 2025`
 
