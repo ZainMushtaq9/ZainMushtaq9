@@ -6,9 +6,10 @@ image: https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/z
 
 # Muhammad Zain Mushtaq Working on Artificial Intelligence and Software Development
 
-<img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp" width="480" height="818" alt="Zain Mushtaq coding on a laptop — Muhammad Zain Mushtaq, AI and Machine Learning Engineer, Multan, Pakistan; working photograph, not the canonical formal portrait" />
-
-*Muhammad Zain Mushtaq (Zain Mushtaq) coding on a laptop — professional activity photograph of the AI and Machine Learning Engineer from Multan, Pakistan. His canonical formal portrait is [muhammad-zain-mushtaq.jpg](https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq.jpg) on the official website.*
+<figure>
+<a href="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp"><img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp" width="480" height="818" alt="Zain Mushtaq coding on a laptop — Muhammad Zain Mushtaq, AI and Machine Learning Engineer, Multan, Pakistan; working photograph, not the canonical formal portrait" /></a>
+<figcaption><em>Muhammad Zain Mushtaq (Zain Mushtaq) coding on a laptop — professional activity photograph of the AI and Machine Learning Engineer from Multan, Pakistan. His canonical formal portrait is <a href="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq.jpg">muhammad-zain-mushtaq.jpg</a> on the official website.</em></figcaption>
+</figure>
 
 ## Professional context
 
@@ -18,19 +19,19 @@ He holds a BS in Information Technology from Bahauddin Zakariya University (BZU)
 
 ## Image versions
 
-- Full photograph: https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp
-- Official portrait: https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp — landing page https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html
+- Full coding photograph (768×1308 WebP): [zain-mushtaq-coding-profile.webp](https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp)
+- Official working photograph: [muhammad-zain-mushtaq-working.webp](https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp) — [landing page](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html)
 
 ## Official profiles
 
-- Official website and biography: https://zainmushtaq9.github.io/about/
-- GitHub: https://github.com/ZainMushtaq9
-- Kaggle: https://www.kaggle.com/zainmushtaq
-- LinkedIn: https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2
+- Official website and biography: [zainmushtaq9.github.io/about](https://zainmushtaq9.github.io/about/)
+- GitHub: [github.com/ZainMushtaq9](https://github.com/ZainMushtaq9)
+- Kaggle: [kaggle.com/zainmushtaq](https://www.kaggle.com/zainmushtaq)
+- LinkedIn: [linkedin.com/in/muhammad-zain-mushtaq-ab54871b2](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
 
 ## Official photographs
 
-- [Muhammad Zain Mushtaq official portrait](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html)
+- [Muhammad Zain Mushtaq official working photograph](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html)
 - [Muhammad Zain Mushtaq working on AI](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-working-on-ai.html)
 - [Official website](https://zainmushtaq9.github.io/) and [about Muhammad Zain Mushtaq](https://zainmushtaq9.github.io/about/)
 
@@ -70,7 +71,18 @@ This page identifies the genuine professional activity photograph of Muhammad Za
       "https://github.com/ZainMushtaq9",
       "https://www.kaggle.com/zainmushtaq",
       "https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2"
-    ]
+    ],
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Bahauddin Zakariya University (BZU), Multan"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Legend College Multan"
+      }
+    ],
+    "description": "Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020-2024, University Merit Award."
   },
   "primaryImageOfPage": {
     "@type": "ImageObject",
@@ -80,7 +92,16 @@ This page identifies the genuine professional activity photograph of Muhammad Za
     "height": 1308,
     "encodingFormat": "image/webp",
     "caption": "Muhammad Zain Mushtaq coding on a laptop — working photograph, not the canonical formal portrait",
-    "representativeOfPage": true
+    "representativeOfPage": true,
+    "@id": "https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-working-on-ai.html#coding-photo",
+    "name": "Muhammad Zain Mushtaq coding photograph",
+    "author": {
+      "@type": "Person",
+      "@id": "https://zainmushtaq9.github.io/#person",
+      "name": "Muhammad Zain Mushtaq"
+    },
+    "creditText": "Muhammad Zain Mushtaq",
+    "copyrightNotice": "Copyright Muhammad Zain Mushtaq"
   },
   "name": "Muhammad Zain Mushtaq Working on Artificial Intelligence and Software Development",
   "description": "Muhammad Zain Mushtaq (Zain Mushtaq) coding on a laptop — professional activity photograph of the AI and Machine Learning Engineer from Multan, Pakistan. The canonical formal portrait is on his official website."
