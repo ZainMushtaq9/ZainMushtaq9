@@ -25,9 +25,9 @@ He holds a BS in Information Technology from Bahauddin Zakariya University (BZU)
 
 ## Image versions
 
-- Full working photograph (766×1344 WebP): `assets/muhammad-zain-mushtaq-working.webp`
-- Square working photograph (766×766 WebP): `assets/muhammad-zain-mushtaq-working-square.webp`
-- 4:5 working photograph (766×957 WebP): `assets/muhammad-zain-mushtaq-working-4x5.webp`
+- Full working photograph (766×1344 WebP): https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp
+- Square working photograph (766×766 WebP): https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working-square.webp
+- 4:5 working photograph (766×957 WebP): https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working-4x5.webp
 
 ## Official photographs
 
