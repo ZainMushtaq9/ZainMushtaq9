@@ -1,10 +1,10 @@
 ---
-title: "Zain Mushtaq AI Photo — Muhammad Zain Mushtaq Working on Artificial Intelligence"
-description: "Zain Mushtaq AI photo: Muhammad Zain Mushtaq (Zain Mushtaq) coding on a laptop — professional activity photograph of the AI and Machine Learning Engineer from Multan, Pakistan. The canonical formal portrait is on his official website."
+title: "Zain Mushtaq AI Photo — Muhammad Zain Mushtaq"
+description: "Zain Mushtaq AI photo: Muhammad Zain Mushtaq coding on a laptop in Multan, Pakistan. BS IT, BZU through Legend College Multan, 2020–2024. Working photo."
 image: https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp
 ---
 
-# Zain Mushtaq AI Photo — Muhammad Zain Mushtaq Working on Artificial Intelligence
+# Zain Mushtaq AI Photo — Muhammad Zain Mushtaq
 
 <figure>
 <a href="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp"><img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp" width="480" height="818" alt="Zain Mushtaq AI photo — Muhammad Zain Mushtaq coding on a laptop, AI and Machine Learning Engineer, Multan, Pakistan; working photograph, not the canonical formal portrait" title="Zain Mushtaq AI photo" /></a>
@@ -90,7 +90,7 @@ This page identifies the genuine professional activity photograph of Muhammad Za
         "name": "Legend College Multan"
       }
     ],
-    "description": "Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020-2024, University Merit Award."
+    "description": "Zain Mushtaq AI photo: Muhammad Zain Mushtaq coding on a laptop in Multan, Pakistan. BS IT, BZU through Legend College Multan, 2020–2024. Working photo."
   },
   "primaryImageOfPage": {
     "@type": "ImageObject",
@@ -111,7 +111,7 @@ This page identifies the genuine professional activity photograph of Muhammad Za
     "creditText": "Muhammad Zain Mushtaq",
     "copyrightNotice": "Copyright Muhammad Zain Mushtaq"
   },
-  "name": "Zain Mushtaq AI Photo — Muhammad Zain Mushtaq Working on Artificial Intelligence",
-  "description": "Zain Mushtaq AI photo: Muhammad Zain Mushtaq (Zain Mushtaq) coding on a laptop — professional activity photograph of the AI and Machine Learning Engineer from Multan, Pakistan. The canonical formal portrait is on his official website."
+  "name": "Zain Mushtaq AI Photo — Muhammad Zain Mushtaq",
+  "description": "Zain Mushtaq AI photo: Muhammad Zain Mushtaq coding on a laptop in Multan, Pakistan. BS IT, BZU through Legend College Multan, 2020–2024. Working photo."
 }
 </script>

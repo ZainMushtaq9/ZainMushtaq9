@@ -1,6 +1,6 @@
 ---
 title: "Muhammad Zain Mushtaq — Official Photographs"
-description: "Official portrait and working photographs of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. BS Information Technology, BZU, through Legend College Multan, 2020-2024."
+description: "Official portrait and working photos of Muhammad Zain Mushtaq, Data Scientist, in Multan, Pakistan. BS IT, BZU through Legend College Multan, 2020–2024."
 image: https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-data-scientist.jpg
 ---
 
@@ -25,7 +25,7 @@ Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engine
   "@id": "https://zainmushtaq9.github.io/ZainMushtaq9/#profilepage",
   "url": "https://zainmushtaq9.github.io/ZainMushtaq9/",
   "name": "Muhammad Zain Mushtaq — Official Photographs",
-  "description": "Official portrait and working photographs of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. BS Information Technology, BZU, through Legend College Multan, 2020-2024.",
+  "description": "Official portrait and working photos of Muhammad Zain Mushtaq, Data Scientist, in Multan, Pakistan. BS IT, BZU through Legend College Multan, 2020–2024.",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://zainmushtaq9.github.io/#person",

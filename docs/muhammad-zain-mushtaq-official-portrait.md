@@ -1,6 +1,6 @@
 ---
 title: "Muhammad Zain Mushtaq — Official Portrait Photo"
-description: "Official portrait photo of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020-2024."
+description: "Official portrait photo of Muhammad Zain Mushtaq, Data Scientist and ML Engineer, Multan, Pakistan. BS IT, BZU through Legend College Multan, 2020–2024."
 image: https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg
 ---
 
@@ -97,7 +97,7 @@ This page identifies the canonical formal portrait and the genuine working photo
         "name": "Legend College Multan"
       }
     ],
-    "description": "Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020-2024, University Merit Award."
+    "description": "Official portrait photo of Muhammad Zain Mushtaq, Data Scientist and ML Engineer, Multan, Pakistan. BS IT, BZU through Legend College Multan, 2020–2024."
   },
   "primaryImageOfPage": {
     "@type": "ImageObject",
@@ -119,7 +119,7 @@ This page identifies the canonical formal portrait and the genuine working photo
     "representativeOfPage": true
   },
   "name": "Muhammad Zain Mushtaq — Official Portrait Photo",
-  "description": "Official portrait photo of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020-2024.",
+  "description": "Official portrait photo of Muhammad Zain Mushtaq, Data Scientist and ML Engineer, Multan, Pakistan. BS IT, BZU through Legend College Multan, 2020–2024.",
   "associatedMedia": {
     "@type": "ImageObject",
     "@id": "https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html#working-photo",
