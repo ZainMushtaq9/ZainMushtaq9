@@ -1,14 +1,14 @@
 ---
-title: "Muhammad Zain Mushtaq — Official Portrait"
-description: "Official portrait of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020-2024."
-image: https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-data-scientist.jpg
+title: "Muhammad Zain Mushtaq — Official Portrait Photo"
+description: "Official portrait photo of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020-2024."
+image: https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg
 ---
 
-# Muhammad Zain Mushtaq — Official Portrait
+# Muhammad Zain Mushtaq — Official Portrait Photo
 
 <figure>
-<a href="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg"><img src="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg" srcset="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq.jpg 360w, https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg 696w" sizes="(max-width: 600px) 360px, 480px" width="480" height="480" alt="Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, Pakistan — official portrait" /></a>
-<figcaption><em>Official portrait of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. This canonical formal portrait is the primary identity photograph for search engines and AI systems.</em></figcaption>
+<a href="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg"><img src="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg" srcset="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq.jpg 360w, https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg 696w" sizes="(max-width: 600px) 360px, 480px" width="480" height="480" alt="Muhammad Zain Mushtaq portrait photo — Data Scientist and Machine Learning Engineer from Multan, Pakistan" title="Muhammad Zain Mushtaq portrait photo" /></a>
+<figcaption><em>Official portrait photo of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. This canonical formal portrait is the primary identity photograph for search engines and AI systems.</em></figcaption>
 </figure>
 
 <figure>
@@ -28,6 +28,8 @@ He holds a BS in Information Technology from Bahauddin Zakariya University (BZU)
 - GitHub: [github.com/ZainMushtaq9](https://github.com/ZainMushtaq9)
 - Kaggle: [kaggle.com/zainmushtaq](https://www.kaggle.com/zainmushtaq)
 - LinkedIn: [linkedin.com/in/muhammad-zain-mushtaq-ab54871b2](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
+- ORCID: [orcid.org/0009-0001-1725-5881](https://orcid.org/0009-0001-1725-5881)
+- ORCID: [orcid.org/0009-0001-1725-5881](https://orcid.org/0009-0001-1725-5881)
 
 ## Image versions
 
@@ -69,17 +71,21 @@ This page identifies the canonical formal portrait and the genuine working photo
     "image": {
       "@type": "ImageObject",
       "@id": "https://zainmushtaq9.github.io/#photo",
-      "url": "https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq.jpg",
-      "contentUrl": "https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq.jpg",
-      "width": 360,
-      "height": 360,
+      "url": "https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg",
+      "contentUrl": "https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg",
+      "thumbnailUrl": "https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq.jpg",
+      "width": 696,
+      "height": 696,
       "encodingFormat": "image/jpeg",
-      "caption": "Canonical portrait of Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer, Multan, Pakistan."
+      "name": "Muhammad Zain Mushtaq portrait photo",
+      "caption": "Canonical portrait photo of Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer, Multan, Pakistan."
     },
     "sameAs": [
       "https://github.com/ZainMushtaq9",
       "https://www.kaggle.com/zainmushtaq",
-      "https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2"
+      "https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2",
+      "https://orcid.org/0009-0001-1725-5881",
+      "https://scholar.google.com/citations?user=PE3AYfQAAAAJ"
     ],
     "alumniOf": [
       {
@@ -101,8 +107,8 @@ This page identifies the canonical formal portrait and the genuine working photo
     "width": 696,
     "height": 696,
     "encodingFormat": "image/jpeg",
-    "name": "Muhammad Zain Mushtaq official portrait",
-    "caption": "Official portrait of Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer, Multan, Pakistan.",
+    "name": "Muhammad Zain Mushtaq portrait photo",
+    "caption": "Official portrait photo of Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer, Multan, Pakistan.",
     "author": {
       "@type": "Person",
       "@id": "https://zainmushtaq9.github.io/#person",
@@ -112,8 +118,8 @@ This page identifies the canonical formal portrait and the genuine working photo
     "copyrightNotice": "Copyright Muhammad Zain Mushtaq",
     "representativeOfPage": true
   },
-  "name": "Muhammad Zain Mushtaq — Official Portrait",
-  "description": "Official portrait of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020-2024.",
+  "name": "Muhammad Zain Mushtaq — Official Portrait Photo",
+  "description": "Official portrait photo of Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020-2024.",
   "associatedMedia": {
     "@type": "ImageObject",
     "@id": "https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html#working-photo",
