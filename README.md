@@ -291,7 +291,7 @@ Muhammad Zain Mushtaq (Zain Mushtaq, also known as Zain Malik and Malik Zain) is
 ### 📷 Muhammad Zain Mushtaq — Photos
 
 <p align="center">
-  <img src="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq.jpg" width="320" height="320" alt="Canonical portrait of Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, Pakistan" />
+  <img src="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg" width="320" height="320" alt="Canonical portrait of Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, Pakistan" />
 </p>
 <p align="center"><em>Canonical portrait above. Working photographs below do not replace it.</em></p>
 <p align="center">
