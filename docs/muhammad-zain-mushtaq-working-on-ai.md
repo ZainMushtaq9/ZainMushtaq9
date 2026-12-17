@@ -1,5 +1,5 @@
 ---
-title: "Zain Mushtaq AI Photo — Muhammad Zain Mushtaq"
+title: "Muhammad Zain Mushtaq AI Photo"
 description: "Zain Mushtaq AI photo: Muhammad Zain Mushtaq coding on a laptop in Multan, Pakistan. BS IT, BZU through Legend College Multan, 2020–2024. Working photo."
 image: https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp
 ---

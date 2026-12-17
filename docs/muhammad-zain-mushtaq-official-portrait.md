@@ -1,5 +1,5 @@
 ---
-title: "Muhammad Zain Mushtaq — Official Portrait Photo"
+title: "Muhammad Zain Mushtaq Portrait"
 description: "Official portrait photo of Muhammad Zain Mushtaq, Data Scientist and ML Engineer, Multan, Pakistan. BS IT, BZU through Legend College Multan, 2020–2024."
 image: https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg
 ---
