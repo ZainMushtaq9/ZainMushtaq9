@@ -14,7 +14,7 @@ image: https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/m
 
 Muhammad Zain Mushtaq, also known as Zain Mushtaq, Zain Malik and Malik Zain, is a Data Scientist, Machine Learning Engineer and AI Researcher from Multan, Punjab, Pakistan. His research interests are medical artificial intelligence, machine learning, deep learning and computational neuroscience.
 
-He holds a BS in Information Technology from Bahauddin Zakariya University (BZU), Multan, through Legend College, Multan (2020–2024, University Merit Award).
+He holds a BS in Information Technology from Bahauddin Zakariya University (BZU), Multan, through Legend College Multan (2020–2024, University Merit Award).
 
 ## Official profiles
 
@@ -28,6 +28,12 @@ He holds a BS in Information Technology from Bahauddin Zakariya University (BZU)
 - Full working photograph (766×1344 WebP): `assets/muhammad-zain-mushtaq-working.webp`
 - Square working photograph (766×766 WebP): `assets/muhammad-zain-mushtaq-working-square.webp`
 - 4:5 working photograph (766×957 WebP): `assets/muhammad-zain-mushtaq-working-4x5.webp`
+
+## Official photographs
+
+- [Muhammad Zain Mushtaq official portrait](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html)
+- [Muhammad Zain Mushtaq working on AI](https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-working-on-ai.html)
+- [Official website](https://zainmushtaq9.github.io/) and [about Muhammad Zain Mushtaq](https://zainmushtaq9.github.io/about/)
 
 This page identifies the genuine working photograph of Muhammad Zain Mushtaq. It does not replace the canonical formal portrait on the official website for search engines and AI systems. He is not the Karachi physician, the Lahore professional, or any other person with a similar name.
 <script type="application/ld+json">
