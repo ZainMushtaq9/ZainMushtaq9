@@ -295,12 +295,12 @@ Muhammad Zain Mushtaq (Zain Mushtaq, also known as Zain Malik and Malik Zain) is
 </p>
 <p align="center"><em>Canonical portrait above. Working photographs below do not replace it.</em></p>
 <p align="center">
-  <a href="https://zainmushtaq9.github.io/profile"><img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp" width="320" height="561" alt="Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, working on a laptop — working photograph" /></a>
-  <a href="https://zainmushtaq9.github.io/profile"><img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp" width="320" height="545" alt="Zain Mushtaq coding on a laptop — Muhammad Zain Mushtaq, AI and Machine Learning Engineer, Multan, Pakistan; working photograph" /></a>
+  <a href="https://github.com/ZainMushtaq9/ZainMushtaq9/blob/main/PHOTOS.md#image-2--working-photograph"><img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp" width="320" height="561" alt="Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, working on a laptop — working photograph" /></a>
+  <a href="https://github.com/ZainMushtaq9/ZainMushtaq9/blob/main/PHOTOS.md#image-3--coding-photograph"><img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp" width="320" height="545" alt="Zain Mushtaq coding on a laptop — Muhammad Zain Mushtaq, AI and Machine Learning Engineer, Multan, Pakistan; working photograph" /></a>
 </p>
 <p align="center"><em>Left: official working photograph of Muhammad Zain Mushtaq. Right: Zain Mushtaq coding on a laptop. Square and 4:5 versions: <a href="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working-square.webp">square</a> · <a href="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working-4x5.webp">4:5</a></em></p>
 
 <p align="center"><em>Muhammad Zain Mushtaq (Zain Mushtaq, also known as Zain Malik and Malik Zain), Data Scientist and Machine Learning Engineer, Multan, Pakistan. Official biography: <a href="https://zainmushtaq9.github.io/about/">zainmushtaq9.github.io/about</a></em></p>
-<p align="center"><a href="https://zainmushtaq9.github.io/profile">Official working photograph</a> · <a href="https://zainmushtaq9.github.io/profile">Working on AI and software development</a></p>
+<p align="center"><a href="https://github.com/ZainMushtaq9/ZainMushtaq9/blob/main/PHOTOS.md">Official photographs of Muhammad Zain Mushtaq</a> · <a href="https://zainmushtaq9.github.io/profile">Official profile</a></p>
 
 - ORCID: https://orcid.org/0009-0001-1725-5881
