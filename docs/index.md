@@ -1,7 +1,7 @@
 ---
 title: "Muhammad Zain Mushtaq Photographs"
 description: "Official portrait and working photos of Muhammad Zain Mushtaq, Data Scientist, in Multan, Pakistan. BS IT, BZU through Legend College Multan, 2020–2024."
-image: https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-data-scientist.jpg
+image: https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg
 ---
 
 # Muhammad Zain Mushtaq — Official Photographs
