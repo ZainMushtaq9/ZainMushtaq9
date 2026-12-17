@@ -41,7 +41,7 @@
 🏅 &nbsp;**University Merit Award Recipient**
 📍 &nbsp;Multan, Pakistan
 
-Muhammad Zain Mushtaq (Zain Mushtaq) is a Data Scientist and Machine Learning Engineer from Multan, Pakistan. He holds a BS in Information Technology from Bahauddin Zakariya University (BZU), Multan, through Legend College, Multan (2020–2024, University Merit Award). His BS thesis, Aiclinix, is a multi-disease detection system for heart disease, stroke, liver disease, pneumonia and diabetes (documented results include pneumonia 92% and stroke 88%; a research/thesis project, not a clinically validated diagnostic tool), served through a Flask API. He worked as an AI and Chatbot Developer (Internship) at ABIT Consulting (Pvt.) Ltd., Multan, from March to August 2025, and as a freelance ML Engineer from September 2023 to March 2025. His research interest is AI in healthcare and computational neuroscience — explainable AI/ML for healthcare diagnostics and neurodegenerative disease prediction, including early Alzheimer's diagnosis from multimodal neuroimaging and biomarker data.
+Muhammad Zain Mushtaq (Zain Mushtaq) is a Data Scientist and Machine Learning Engineer from Multan, Pakistan. He holds a BS in Information Technology from Bahauddin Zakariya University (BZU), Multan, through Legend College, Multan (2020–2024, University Merit Award). His BS thesis, Aiclinix, is a multi-disease detection system for heart disease, stroke, liver disease, pneumonia and diabetes (documented results include unverified performance figures; a research/thesis project, not a clinically validated diagnostic tool), served through a Flask API. He worked as an AI and Chatbot Developer (Internship) at ABIT Consulting (Pvt.) Ltd., Multan, from March to August 2025, and as a freelance ML Engineer from September 2023 to March 2025. His research interest is AI in healthcare and computational neuroscience — explainable AI/ML for healthcare diagnostics and neurodegenerative disease prediction, including early Alzheimer's diagnosis from multimodal neuroimaging and biomarker data.
 
 | | |
 |---|---|
@@ -58,7 +58,7 @@ Muhammad Zain Mushtaq (Zain Mushtaq) is a Data Scientist and Machine Learning En
 <!--              WHAT I'M UP TO                                    -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-- 🔭 **Thesis** → **AIClinix** – AI-powered multi-disease diagnostics platform (documented results: pneumonia 92%, stroke 88%; research/thesis project, not clinically validated)
+- 🔭 **Thesis** → **AIClinix** – AI-powered multi-disease diagnostics platform (documented results: unverified performance figures; research/thesis project, not clinically validated)
 - 📓 **Projects** → 25 machine-learning projects and 20 journal reports, with 42 public GitHub repositories (healthcare AI, cybersecurity, agriculture, finance, NLP) — [zainmushtaq9.github.io](https://zainmushtaq9.github.io/)
 - 💼 **Status** → Data Scientist and Machine Learning Engineer — open to full-time opportunities 🟢
 - 🌱 **Currently learning** → Agentic AI systems, scalable backend architectures, cloud deployment & LLM fine-tuning
@@ -126,7 +126,7 @@ Muhammad Zain Mushtaq (Zain Mushtaq) is a Data Scientist and Machine Learning En
     <td width="50%" valign="top">
       <h3>🏥 AIClinix</h3>
       <p><strong>AI-Powered Multi-Disease Diagnostics</strong></p>
-      <p>Screens for 5 diseases (Heart, Stroke, Liver, Pneumonia, Diabetes). Documented results include <strong>pneumonia 92%</strong> and <strong>stroke 88%</strong>. Built with TensorFlow, Flask REST API, and a responsive web dashboard. Research/thesis project — not clinically validated.</p>
+      <p>Screens for 5 diseases (Heart, Stroke, Liver, Pneumonia, Diabetes). Performance figures are not independently verified. Built with TensorFlow, Flask REST API, and a responsive web dashboard. Research/thesis project — not clinically validated.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-1a1a2e?style=flat-square&logo=python&logoColor=B8860B"/>
         <img src="https://img.shields.io/badge/TensorFlow-1a1a2e?style=flat-square&logo=tensorflow&logoColor=B8860B"/>
@@ -214,7 +214,7 @@ Muhammad Zain Mushtaq (Zain Mushtaq) is a Data Scientist and Machine Learning En
 
 **💻 Freelance AI & ML Developer** &nbsp;`Sep 2023 – Mar 2025`
 
-- 🧠 Built diagnostic ML models for 5 healthcare conditions (Heart, Stroke, Liver, Pneumonia, Diabetes), with documented pneumonia 92% and stroke 88% results (research prototypes, not clinically validated)
+- 🧠 Built diagnostic ML models for 5 healthcare conditions (Heart, Stroke, Liver, Pneumonia, Diabetes), with documented unverified performance figures results (research prototypes, not clinically validated)
 - 🔒 Developed DDoS & SQL injection detection systems for cybersecurity clients
 - 🤖 Integrated **Claude API & Gemini API** for LLM-powered automation and intelligent document processing
 - 🛠️ Delivered **10+ client projects** — dashboards, e-commerce platforms, scrapers & production REST APIs
