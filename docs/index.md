@@ -9,7 +9,7 @@ image: https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-
 Muhammad Zain Mushtaq (Zain Mushtaq), Data Scientist and Machine Learning Engineer from Multan, Pakistan. BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan (2020–2024, University Merit Award).
 
 <figure>
-<a href="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg"><img src="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg" width="480" height="480" alt="Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, Pakistan — official portrait" /></a>
+<a href="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg"><img src="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg" width="480" height="480" alt="Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, Pakistan — official portrait" fetchpriority="high" /></a>
 <figcaption><em>Official portrait of Muhammad Zain Mushtaq — canonical formal portrait.</em></figcaption>
 </figure>
 

@@ -7,7 +7,7 @@ image: https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/z
 # Zain Mushtaq AI Photo — Muhammad Zain Mushtaq
 
 <figure>
-<a href="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp"><img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp" width="480" height="818" alt="Zain Mushtaq AI photo — Muhammad Zain Mushtaq coding on a laptop, AI and Machine Learning Engineer, Multan, Pakistan; working photograph, not the canonical formal portrait" title="Zain Mushtaq AI photo" /></a>
+<a href="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp"><img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp" width="480" height="818" alt="Zain Mushtaq AI photo — Muhammad Zain Mushtaq coding on a laptop, AI and Machine Learning Engineer, Multan, Pakistan; working photograph, not the canonical formal portrait" title="Zain Mushtaq AI photo" fetchpriority="high" /></a>
 <figcaption><em>Zain Mushtaq AI photo: Muhammad Zain Mushtaq (Zain Mushtaq) coding on a laptop — professional activity photograph of the AI and Machine Learning Engineer from Multan, Pakistan. His canonical formal portrait is <a href="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq.jpg">muhammad-zain-mushtaq.jpg</a> on the official website.</em></figcaption>
 </figure>
 
