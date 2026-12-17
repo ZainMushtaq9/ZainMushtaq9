@@ -16,6 +16,11 @@ Muhammad Zain Mushtaq, also known as Zain Mushtaq, Zain Malik and Malik Zain, is
 
 He holds a BS in Information Technology from Bahauddin Zakariya University (BZU), Multan, through Legend College Multan (2020–2024, University Merit Award).
 
+## Image versions
+
+- Full photograph: https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/zain-mushtaq-coding-profile.webp
+- Official portrait: https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-working.webp — landing page https://zainmushtaq9.github.io/ZainMushtaq9/muhammad-zain-mushtaq-official-portrait.html
+
 ## Official profiles
 
 - Official website and biography: https://zainmushtaq9.github.io/about/
