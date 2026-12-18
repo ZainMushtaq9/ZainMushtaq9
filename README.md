@@ -57,7 +57,7 @@ Muhammad Zain Mushtaq (Zain Mushtaq, also known as Zain Malik and Malik Zain) is
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 - 🔭 **Thesis** → **AIClinix** – AI-powered multi-disease diagnostics platform (documented results: unverified performance figures; research/thesis project, not clinically validated)
-- 📓 **Projects** → 25 machine-learning projects and 20 journal reports, with 42 public GitHub repositories (healthcare AI, cybersecurity, agriculture, finance, NLP) — [zainmushtaq9.github.io](https://zainmushtaq9.github.io/)
+- 📓 **Projects** → 25 machine-learning projects and 20 journal reports, with 43 public GitHub repositories (42 original and 1 fork) (healthcare AI, cybersecurity, agriculture, finance, NLP) — [zainmushtaq9.github.io](https://zainmushtaq9.github.io/)
 - 💼 **Status** → Data Scientist and Machine Learning Engineer — open to full-time opportunities 🟢
 - 🌱 **Currently learning** → Agentic AI systems, scalable backend architectures, cloud deployment & LLM fine-tuning
 - 💬 **Ask me about** → AI agents, ML pipelines, Medical AI, scraping & automation
