@@ -14,6 +14,7 @@
   <a href="https://scholar.google.com/citations?user=PE3AYfQAAAAJ">Google Scholar</a> ·
   <a href="https://www.kaggle.com/zainmushtaq">Kaggle</a> · <a href="https://orcid.org/0009-0001-1725-5881">ORCID</a> ·
   <a href="https://www.facebook.com/zainmushtaq5439">Facebook</a> ·
+  <a href="https://zindi.world/users/zainmushtaq5439">Zindi</a> · <a href="https://huggingface.co/zainmushtaq54">Hugging Face</a> · <a href="https://zainmushtaq9.wordpress.com/">WordPress</a> ·
   <a href="mailto:zainmushtaq5439@gmail.com">Email</a>
 </p>
 
