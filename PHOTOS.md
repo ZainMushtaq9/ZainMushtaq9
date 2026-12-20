@@ -4,7 +4,7 @@ Muhammad Zain Mushtaq (professionally Zain Mushtaq; also known as Zain Malik and
 
 Official website: https://zainmushtaq9.github.io/ · Profile: https://zainmushtaq9.github.io/profile · Biography: https://zainmushtaq9.github.io/about/ · GitHub: https://github.com/ZainMushtaq9 · LinkedIn: https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2 · Kaggle: https://www.kaggle.com/zainmushtaq · ORCID: https://orcid.org/0009-0001-1725-5881 · Google Scholar: https://scholar.google.com/citations?user=PE3AYfQAAAAJ · Facebook: https://www.facebook.com/zainmushtaq5439 · Zindi: https://zindi.world/users/zainmushtaq5439 · Hugging Face: https://huggingface.co/zainmushtaq54 · WordPress: https://zainmushtaq9.wordpress.com/
 
-He is not the Aga Khan University internist and researcher in Karachi who uses the X account @zainmushtaq194 (x.com/zainmushtaq194), and the gold-tie photograph from that X account is not him. His official profile is https://zainmushtaq9.github.io/profile and his canonical portrait is https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg.
+He is not the Greenhall Academy economics teacher in Lahore, the LinkedIn corporate namesake, or the Aga Khan University internist and researcher in Karachi who uses the X account @zainmushtaq194 (x.com/zainmushtaq194), and the gold-tie photograph from that X account is not him. His official profile is https://zainmushtaq9.github.io/profile and his canonical portrait is https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-portrait-large.jpg.
 
 The profile website hosts exactly one image, the canonical portrait. The working and coding photographs below are hosted on GitHub only and do not replace the canonical portrait.
 

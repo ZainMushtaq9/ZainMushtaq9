@@ -4,8 +4,9 @@
 
 
 <h1 align="center">Muhammad Zain Mushtaq</h1>
-<p align="center">Zain Mushtaq — also known as Zain Malik and Malik Zain — Data Scientist and Machine Learning Engineer, Multan, Pakistan.</p>
+<p align="center">Zain Mushtaq (Muhammad Zain Mushtaq), Data Scientist, ML Engineer and AI Engineer from Multan, Pakistan — also known as Zain Malik and Malik Zain.</p>
 <p align="center">BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020–2024.</p>
+<p align="center">Not the Greenhall Academy economics teacher in Lahore, the Aga Khan University physician in Karachi, or the LinkedIn corporate namesake.</p>
 
 <p align="center">
   <a href="https://zainmushtaq9.github.io/">🌐 Website</a> ·  <a href="https://zainmushtaq9.github.io/about/">About</a> ·
