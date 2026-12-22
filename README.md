@@ -293,12 +293,12 @@ Muhammad Zain Mushtaq (Zain Mushtaq, also known as Zain Malik and Malik Zain) is
 ### 📷 Muhammad Zain Mushtaq — Photos
 
 <p align="center">
-  <img src="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-official-portrait.jpg" width="320" height="320" alt="Canonical portrait of Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, Pakistan" />
+  <img src="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-official-portrait.jpg" width="320" height="320" alt="Official portrait of Muhammad Zain Mushtaq, Data Scientist, ML Engineer and AI Engineer from Multan, Pakistan, BS IT BZU through Legend College Multan 2020-2024, ZainMushtaq9 official portrait" />
 </p>
 <p align="center"><em>Canonical portrait above. Working photographs below do not replace it.</em></p>
 <p align="center">
-  <a href="https://github.com/ZainMushtaq9/ZainMushtaq9/blob/main/PHOTOS.md#image-2--working-photograph"><img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-working.jpg" width="320" height="561" alt="Muhammad Zain Mushtaq, Data Scientist and Machine Learning Engineer from Multan, working on a laptop — working photograph" /></a>
-  <a href="https://github.com/ZainMushtaq9/ZainMushtaq9/blob/main/PHOTOS.md#image-3--coding-photograph"><img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-coding.jpg" width="320" height="545" alt="Zain Mushtaq coding on a laptop — Muhammad Zain Mushtaq, AI and Machine Learning Engineer, Multan, Pakistan; working photograph" /></a>
+  <a href="https://github.com/ZainMushtaq9/ZainMushtaq9/blob/main/PHOTOS.md#image-2--working-photograph"><img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-working.jpg" width="320" height="561" alt="Muhammad Zain Mushtaq working photograph, Data Scientist ML Engineer AI Engineer Multan Pakistan, Legend College Multan, ZainMushtaq9" /></a>
+  <a href="https://github.com/ZainMushtaq9/ZainMushtaq9/blob/main/PHOTOS.md#image-3--coding-photograph"><img src="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-coding.jpg" width="320" height="545" alt="Muhammad Zain Mushtaq coding photograph, Data Scientist ML Engineer AI Engineer Multan Pakistan, Legend College Multan, ZainMushtaq9" /></a>
 </p>
 <p align="center"><em>Left: official working photograph of Muhammad Zain Mushtaq. Right: Zain Mushtaq coding on a laptop. Square and 4:5 versions: <a href="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-working-square.jpg">square</a> · <a href="https://raw.githubusercontent.com/ZainMushtaq9/ZainMushtaq9/main/assets/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-working-4x5.jpg">4:5</a></em></p>
 
