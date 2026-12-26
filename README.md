@@ -5,7 +5,7 @@
 
 <h1 align="center">Muhammad Zain Mushtaq</h1>
 <p align="center">Zain Mushtaq (Muhammad Zain Mushtaq), Data Scientist, ML Engineer and AI Engineer from Multan, Pakistan — also known as Zain Malik and Malik Zain.</p>
-<p align="center">BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan, 2020–2024.</p>
+<p align="center">BS Information Technology, Bahauddin Zakariya University (BZU), through Legend College Multan.</p>
 <p align="center">Not the Greenhall Academy economics teacher in Lahore, the Aga Khan University physician in Karachi, or the LinkedIn corporate namesake.</p>
 
 <p align="center">
@@ -37,11 +37,10 @@
 
 ### 👋 About Me
 
-🎓 &nbsp;**BS Information Technology** · Bahauddin Zakariya University (BZU), Multan, through Legend College, Multan (2020–2024)
-🏅 &nbsp;**University Merit Award Recipient**
+🎓 &nbsp;**BS Information Technology** · Bahauddin Zakariya University (BZU), Multan, through Legend College, Multan
 📍 &nbsp;Multan, Pakistan
 
-Muhammad Zain Mushtaq (Zain Mushtaq, also known as Zain Malik and Malik Zain) is a Data Scientist and Machine Learning Engineer from Multan, Pakistan. He holds a BS in Information Technology from Bahauddin Zakariya University (BZU), Multan, through Legend College, Multan (2020–2024, University Merit Award). His BS thesis, Aiclinix, is a multi-disease detection system for heart disease, stroke, liver disease, pneumonia and diabetes (documented results include unverified performance figures; a research/thesis project, not a clinically validated diagnostic tool), served through a Flask API. He worked as an AI and Chatbot Developer (Internship) at ABIT Consulting (Pvt.) Ltd., Multan, from March to August 2025, and as a freelance ML Engineer from September 2023 to March 2025. His research interest is AI in healthcare and computational neuroscience — explainable AI/ML for healthcare diagnostics and neurodegenerative disease prediction, including early Alzheimer's diagnosis from multimodal neuroimaging and biomarker data.
+Muhammad Zain Mushtaq (Zain Mushtaq, also known as Zain Malik and Malik Zain) is a Data Scientist and Machine Learning Engineer from Multan, Pakistan. He holds a BS in Information Technology from Bahauddin Zakariya University (BZU), Multan, through Legend College, Multan. His BS thesis, Aiclinix, is a multi-disease detection system for heart disease, stroke, liver disease, pneumonia and diabetes (documented results include unverified performance figures; a research/thesis project, not a clinically validated diagnostic tool), served through a Flask API. He worked as an AI and Chatbot Developer (Internship) at ABIT Consulting (Pvt.) Ltd., Multan, from March to August 2025, and as a freelance ML Engineer from September 2023 to March 2025. His research interest is AI in healthcare and computational neuroscience — explainable AI/ML for healthcare diagnostics and neurodegenerative disease prediction, including early Alzheimer's diagnosis from multimodal neuroimaging and biomarker data.
 
 | | |
 |---|---|
@@ -132,7 +131,7 @@ Muhammad Zain Mushtaq (Zain Mushtaq, also known as Zain Malik and Malik Zain) is
         `TensorFlow`
         `Flask`
       </p>
-      <p>⭐ <strong>Final Year Project · Merit Award</strong></p>
+      <p>⭐ <strong>Final Year Project</strong></p>
     </td>
     <td width="50%" valign="top">
       <h3>📊 Hisab Rakho</h3>
@@ -293,7 +292,7 @@ Muhammad Zain Mushtaq (Zain Mushtaq, also known as Zain Malik and Malik Zain) is
 ### 📷 Muhammad Zain Mushtaq — Photos
 
 <p align="center">
-  <img src="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-official-portrait.jpg" width="320" height="320" alt="Official portrait of Muhammad Zain Mushtaq, Data Scientist, ML Engineer and AI Engineer from Multan, Pakistan, BS IT BZU through Legend College Multan 2020-2024, ZainMushtaq9 official portrait" />
+  <img src="https://zainmushtaq9.github.io/assets/img/muhammad-zain-mushtaq-data-scientist-multan-zainmushtaq9-official-portrait.jpg" width="320" height="320" alt="Official portrait of Muhammad Zain Mushtaq, Data Scientist, ML Engineer and AI Engineer from Multan, Pakistan, BS IT BZU through Legend College Multan, ZainMushtaq9 official portrait" />
 </p>
 <p align="center"><em>Canonical portrait above. Working photographs below do not replace it.</em></p>
 <p align="center">
